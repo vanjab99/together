@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together — Privacy policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1d1d1f; }
+  h1 { color: #2F5D50; }
+  h2 { margin-top: 32px; }
+  a { color: #2F5D50; }
+  .muted { color: #666; }
+</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p class="muted">Together · last updated 8 December 2026</p>
+
+<p>Together is a private, non-commercial app used by two people to coordinate their schedules.
+It is operated by Vanja (<a href="mailto:vbarlovic@gmail.com">vbarlovic@gmail.com</a>), based in Croatia.
+There are no ads, no analytics and no sale or sharing of data with anyone.</p>
+
+<h2>What Google data the app accesses</h2>
+<ul>
+  <li><strong>Free/busy information</strong> (<code>calendar.freebusy</code>): the start and end times when you are busy.
+      This permission does not give the app access to event titles, descriptions, locations or guests, and the app does not request them.</li>
+  <li><strong>The “Together” calendar</strong> (<code>calendar.app.created</code>): the app creates one secondary calendar
+      called “Together” and manages events in it. It cannot access your other calendars' events.</li>
+  <li><strong>Your calendar list</strong> (<code>calendar.calendarlist.readonly</code>): the names of your calendars,
+      so you can choose which ones count as busy. These names are shown only to you.</li>
+  <li><strong>Basic account information</strong> (<code>openid</code>, <code>email</code>): to identify which Google account is connected.</li>
+</ul>
+
+<h2>What is stored, and where</h2>
+<ul>
+  <li><strong>Busy time ranges</strong> (start and end only) for the next ~4 months, refreshed regularly and replaced on each refresh.</li>
+  <li><strong>Shared events</strong> you create in Together (title, description, date, time, location, reminder). These are visible to both people by design.</li>
+  <li><strong>A Google refresh token</strong>, encrypted at rest in the backend's secure storage (Supabase Vault). It is never sent to the app or to the other person.</li>
+  <li>Your display name, time zone and app preferences.</li>
+</ul>
+<p>Data is stored with Supabase (database hosting in the EU, Frankfurt region). Personal calendar event details are never stored.</p>
+
+<h2>Who can see what</h2>
+<p>The other person can see only when you are <em>busy</em> or <em>free</em> — never why. Shared events are visible to both of you.
+Nobody else has access.</p>
+
+<h2>Limited use</h2>
+<p>Together's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements. Google data is used only to provide the features described above, is not used for
+advertising, is not sold, and is not used to train AI models.</p>
+
+<h2>Deleting your data</h2>
+<p>In the app, <em>Settings → Disconnect Google Calendar</em> revokes the app's Google access and deletes your stored token and busy times.
+You can also revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+To have everything deleted, email <a href="mailto:vbarlovic@gmail.com">vbarlovic@gmail.com</a>.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date above will be updated.</p>
+</body>
+</html>
